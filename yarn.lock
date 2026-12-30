@@ -4383,9 +4383,9 @@ swarm-js@^0.1.40:
     xhr-request "^1.0.1"
 
 tar@^4.0.2, tar@^8.0.0:
-  version "8.0.4"
-  resolved "https://registry.yarnpkg.com/tar/-/tar-8.0.4.tgz#2b257ed0f3c2707ca3c46ee87c2348b7c68b8d83"
-  integrity sha512-efl2GHJOnqAV5jVrxbM8T3KrLyCAdcwtqF7tJOEJAe1S8rUJSkGrPu6nSZLJP6/KE7U2hDpMcktnKLx3iPwcZQ==
+  version "8.2.3"
+  resolved "https://registry.yarnpkg.com/tar/-/tar-8.2.3.tgz#54d6fde0312d65bab87a56acc68620af89559e4d"
+  integrity sha512-we+Kl9CewW7UKfWyucbG0RaTM19pAroyV7nb1+/nW39rv04rj3Re08IAdsSACxGDbQLWbwTDuToWT0nWVJHBeQ==
 
 thriftrw@^3.5.0:
   version "3.11.4"
